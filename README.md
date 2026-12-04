@@ -41,11 +41,11 @@ Contributor to [Vue core](https://github.com/vuejs/core/pulls?q=is%3Apr+author%3
 #### Recent activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#16183](https://github.com/vuejs/core/pull/16183) in [vuejs/core](https://github.com/vuejs/core)
-2. 🎉 Merged PR [#16480](https://github.com/vuejs/core/pull/16480) in [vuejs/core](https://github.com/vuejs/core)
-3. 🎉 Merged PR [#16185](https://github.com/vuejs/core/pull/16185) in [vuejs/core](https://github.com/vuejs/core)
-4. 🎉 Merged PR [#16416](https://github.com/vuejs/core/pull/16416) in [vuejs/core](https://github.com/vuejs/core)
-5. 💪 Opened PR [#6392](https://github.com/vuejs/language-tools/pull/6392) in [vuejs/language-tools](https://github.com/vuejs/language-tools)
+1. 🎉 Merged PR [#6374](https://github.com/vuejs/language-tools/pull/6374) in [vuejs/language-tools](https://github.com/vuejs/language-tools)
+2. 🎉 Merged PR [#6327](https://github.com/vuejs/language-tools/pull/6327) in [vuejs/language-tools](https://github.com/vuejs/language-tools)
+3. 🎉 Merged PR [#16183](https://github.com/vuejs/core/pull/16183) in [vuejs/core](https://github.com/vuejs/core)
+4. 🎉 Merged PR [#16480](https://github.com/vuejs/core/pull/16480) in [vuejs/core](https://github.com/vuejs/core)
+5. 🎉 Merged PR [#16185](https://github.com/vuejs/core/pull/16185) in [vuejs/core](https://github.com/vuejs/core)
 <!--END_SECTION:activity-->
 
 </td>
