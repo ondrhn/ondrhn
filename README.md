@@ -41,11 +41,11 @@ Contributor to [Vue core](https://github.com/vuejs/core/pulls?q=is%3Apr+author%3
 #### Recent activity
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#3067](https://github.com/vuejs/router/pull/3067) in [vuejs/router](https://github.com/vuejs/router)
-2. 💪 Opened PR [#16739](https://github.com/vuejs/core/pull/16739) in [vuejs/core](https://github.com/vuejs/core)
-3. 💪 Opened PR [#5626](https://github.com/vuejs/vitepress/pull/5626) in [vuejs/vitepress](https://github.com/vuejs/vitepress)
-4. 💪 Opened PR [#16726](https://github.com/vuejs/core/pull/16726) in [vuejs/core](https://github.com/vuejs/core)
-5. 💪 Opened PR [#16725](https://github.com/vuejs/core/pull/16725) in [vuejs/core](https://github.com/vuejs/core)
+1. 🎉 Merged PR [#3067](https://github.com/vuejs/router/pull/3067) in [vuejs/router](https://github.com/vuejs/router)
+2. 💪 Opened PR [#1255](https://github.com/vuejs/devtools/pull/1255) in [vuejs/devtools](https://github.com/vuejs/devtools)
+3. 💪 Opened PR [#3067](https://github.com/vuejs/router/pull/3067) in [vuejs/router](https://github.com/vuejs/router)
+4. 💪 Opened PR [#16739](https://github.com/vuejs/core/pull/16739) in [vuejs/core](https://github.com/vuejs/core)
+5. 💪 Opened PR [#5626](https://github.com/vuejs/vitepress/pull/5626) in [vuejs/vitepress](https://github.com/vuejs/vitepress)
 <!--END_SECTION:activity-->
 
 </td>
